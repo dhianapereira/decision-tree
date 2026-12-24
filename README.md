@@ -23,6 +23,6 @@ Agora você pode acessar os resultados da predição da Árvore de decisão. Par
 
 ## Código de terceiros
 
-O arquivo `src/decision-tree.js` reutiliza e adapta código do projeto [decision-tree-js](https://github.com/lagodiuk/decision-tree-js), de Yurii Lahodiuk, copyright (c) 2013, licenciado sob a licença MIT. O texto integral da licença original está preservado em [`licenses/decision-tree-MIT.txt`](licenses/decision-tree-MIT.txt).
+O arquivo `src/decision-tree.js` reutiliza código do projeto [decision-tree-js](https://github.com/lagodiuk/decision-tree-js), de Yurii Lahodiuk, copyright (c) 2013, licenciado sob a licença MIT. O texto integral da licença original está preservado em [`licenses/decision-tree-MIT.txt`](licenses/decision-tree-MIT.txt).
 
 O restante do projeto permanece sob a licença MIT indicada no arquivo [`LICENSE`](LICENSE). A licença do projeto não substitui as licenças aplicáveis ao código de terceiros ou ao dataset.
