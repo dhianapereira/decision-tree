@@ -1,3 +1,10 @@
+/*
+ * Portions adapted from decision-tree-js by Yurii Lahodiuk.
+ * Copyright (c) 2013 Yurii Lahodiuk.
+ * Licensed under the MIT License; see licenses/decision-tree-MIT.txt.
+ * Source: https://github.com/lagodiuk/decision-tree-js
+ */
+
 var dt = (function () {
           
     /**
